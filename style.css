@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+
+.a{
+    /* margin: 100px 200px 0px 250px; */
+    margin: auto;
+    width: 950px;
+    height: 3900px;
+    /* width: 100%;
+    height: 100%; */
+    border: 2px solid black;
+    background-color: lightgrey;
+    padding: 100px;
+}
+
+.b{
+    margin: auto;
+    width: 700px;
+    height: 700px;
+    border: 2px solid black;
+    background-color:rgba(155, 210, 255, 0.348);
+}
+
+.d{
+    margin: auto;
+    width: 700px;
+    height: 700px;
+    border: 2px solid black;
+    background-color: rgba(250, 235, 215, 0.49);
+}
+
+.e{
+    margin: auto;
+    width: 700px;
+    height: 700px;
+    border: 2px solid black;
+    background-color: rgba(216, 112, 147, 0.305);
+}
+
+.f{
+    margin: auto;
+    width: 700px;
+    height: 700px;
+    border: 2px solid black;
+    background-color: rgba(221, 160, 221, 0.459);
+}
+
+.g{
+    margin: auto;
+    width: 700px;
+    height: 700px;
+    border: 2px solid black;
+    background-color: rgba(255, 217, 0, 0.145);
+    /* background-image: url(./images/aerial-view-pink-beach-blue-ocean-wave.jpg);
+    opacity: 0.6; */
+}
+
+.c{
+    text-align: center;
+}
+
+.text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+    text-align: center;
+    font-size: 45px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* body{
+    background-image: url(./images/cloud.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+
+.b, .d, .e, .f, .g {
+    position: relative;
+}
+
+.corner {
+    position: absolute;
+    text-align: center;
+}
+
+.corner img{
+    width: 200px;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.corner p{
+    margin: auto;
+    font-size: 38px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.top-left {
+    top: 10px;
+    left: 10px;
+}
+
+.top-right {
+    top: 10px;
+    right: 10px;
+}
+
+.bottom-left {
+    bottom: 10px;
+    left: 10px;
+}
+
+.bottom-right {
+    bottom: 10px;
+    right: 10px;
+}
+
+#coffee{
+    /* font-family: "Dancing Script", cursive; */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+}
+
